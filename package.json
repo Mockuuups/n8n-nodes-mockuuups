@@ -1,0 +1,56 @@
+{
+  "name": "n8n-nodes-mockuuups",
+  "version": "1.0.0",
+  "description": "n8n community node for Mockuuups Studio — render realistic mockups automatically",
+  "keywords": [
+    "n8n-community-node-package",
+    "mockuuups",
+    "mockups",
+    "device-mockups",
+    "image-generation"
+  ],
+  "license": "MIT",
+  "homepage": "https://mockuuups.studio/api/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mockuuups/n8n-nodes-mockuuups.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mockuuups/n8n-nodes-mockuuups/issues"
+  },
+  "author": {
+    "name": "Mockuuups",
+    "email": "hello@mockuuups.com"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/MockuuupsApi.credentials.js",
+      "dist/credentials/MockuuupsOAuth2Api.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Mockuuups/Mockuuups.node.js"
+    ]
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "npm run build && node --test test/node.test.mjs"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.6.4",
+    "@types/node": "^22.0.0",
+    "n8n-workflow": "3.6.2",
+    "typescript": "^5.8.0"
+  }
+}
